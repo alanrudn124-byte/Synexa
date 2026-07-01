@@ -1,1 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Synexa</title>
 
+<style>
+body{
+margin:0;
+background:#0f172a;
+color:white;
+font-family:Arial,sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+text-align:center;
+width:90%;
+max-width:700px;
+}
+
+h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+p{
+color:#cbd5e1;
+margin-bottom:30px;
+}
+
+input{
+width:80%;
+padding:15px;
+font-size:18px;
+border:none;
+border-radius:12px;
+outline:none;
+}
+
+button{
+padding:15px 25px;
+margin-left:10px;
+font-size:18px;
+border:none;
+border-radius:12px;
+background:#22c55e;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:#16a34a;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+<h1>Synexa</h1>
+<p>Твой собственный ИИ</p>
+
+<input id="msg" placeholder="Напишите сообщение...">
+<button onclick="send()">➜</button>
+
+<p id="answer"></p>
+</div>
+
+<script>
+function send(){
+let text=document.getElementById("msg").value;
+
+if(text==""){
+return;
+}
+
+document.getElementById("answer").innerHTML="Ты написал: "+text;
+}
+</script>
+
+</body>
+</html>
